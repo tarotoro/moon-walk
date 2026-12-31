@@ -1,5 +1,9 @@
 # 月面さんぽ
 
+- 作者（ニックネーム）：tarotoro
+- 公開ページ：https://tarotoro.github.io/moon-walk/
+- リポジトリ：https://github.com/tarotoro/moon-walk
+
 ## 作品について
 月面を歩き回って見学し、ボタンを押すとロケットが地球へ向けて打ち上がる、A-Frame製の3D/VR体験です。
 
@@ -24,11 +28,14 @@
 - moon.jpg / earth.jpg … 授業配布サンプル（aframe-devices-samples）の画像。index.htmlと同じフォルダに置くと、そちらが優先して使われます。無い場合は、ページ内に用意した代替テクスチャで表示されます。
 
 ## 素材の出典
-- moon.jpg / earth.jpg：授業で配布されたサンプル（aframe-devices-samples）
-- ページ内の代替テクスチャ：AI生成（プレビュー用）
-- ロケット・発射塔・旗・岩・月面車・ドームなど：A-Frameの基本図形で自作
-- 音：Web Audio APIでプログラム合成（外部素材なし）
-- ライブラリ：A-Frame https://aframe.io/（CDNから読み込み）
+
+| 素材 | 作者・出典 | ライセンス |
+| --- | --- | --- |
+| moon.jpg / earth.jpg | 授業配布サンプル（aframe-devices-samples） | 授業配布素材 |
+| ページ内の代替テクスチャ | AI生成（プレビュー用） | 自作（AI生成） |
+| ロケット・発射塔・旗・岩・月面車・ドームなど | A-Frameの基本図形で自作 | 自作 |
+| 音（クリック音・打ち上げの轟音） | Web Audio APIでプログラム合成 | 自作（外部素材なし） |
+| A-Frameライブラリ | https://aframe.io/（CDNから読み込み） | MIT License |
 
 ## 生成AIの使い方
 シーン構成とJavaScript（打ち上げ演出・煙パーティクル・流星・発射塔のアーム離脱・合成音）は、生成AI（Muse）と相談しながら作成しました。代替テクスチャの画像もAIで生成したものです。
